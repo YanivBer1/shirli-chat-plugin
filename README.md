@@ -11,6 +11,15 @@ Review customer messages from the channels your business has connected to Shirli
 
 בוחרים בחיבור מתוך העוזר, נכנסים לשירלי ובוחרים את העסק. מסמנים את ההרשאות הרצויות ומאשרים. אם לא חזרתם אוטומטית לעוזר, לוחצים על הקישור במסך האישור. אפשר לשאול ״מי מחכה לתשובה בוואטסאפ?״. טיוטה נשארת אצלכם עד שתשלחו אותה בעצמכם בשירלי.
 
+## Try these requests
+
+- “Which of my WhatsApp, Instagram and Messenger channels are connected?” This checks status without opening customer messages.
+- “Show the WhatsApp conversations that need a human reply.” Choose a single thread from the resulting list.
+- “Summarize that thread and draft a short reply in Hebrew.” The suggested text stays in the assistant.
+- “I want to take over this conversation. Pause automatic replies for this thread.” This changes one thread. Check the pause status and use the link to reply in Shirli.
+
+If a channel is missing, check its plan and account connection in Shirli. If a permission is missing, reconnect and select that permission. For a sign-in with the wrong account, sign out on the approval page, then use the intended account and business. To report a problem privately, email the support address below with the channel and time, leaving out message text, passwords and sign-in codes.
+
 ## Permissions
 
 | Permission | What it lets the assistant do |
