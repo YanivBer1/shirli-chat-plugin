@@ -1,0 +1,27 @@
+{
+  "name": "shirli-chat",
+  "version": "1.0.0",
+  "description": "Find customer messages in WhatsApp, Instagram and Messenger. Draft replies for review or pause automation for one conversation.",
+  "author": {
+    "name": "BERMA AI TECHNOLOGIES LTD",
+    "email": "admin@berma.ai"
+  },
+  "homepage": "https://shirli.berma.ai/en/integrations/assistants",
+  "privacyPolicyUrl": "https://shirli.berma.ai/privacy/",
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Shirli Chat",
+  "license": "MIT",
+  "repository": "https://github.com/YanivBer1/shirli-chat-plugin",
+  "keywords": [
+    "customer-support",
+    "inbox",
+    "WhatsApp",
+    "Instagram",
+    "Messenger",
+    "Hebrew",
+    "human-handoff"
+  ],
+  "documentationUrl": "https://github.com/YanivBer1/shirli-chat-plugin#connect",
+  "termsOfServiceUrl": "https://shirli.berma.ai/terms",
+  "supportUrl": "https://github.com/YanivBer1/shirli-chat-plugin#support"
+}
